@@ -33,3 +33,42 @@ account_balance = '12'
 isinstance(account_balance, int) # False
 account_balance = 12
 isinstance(account_balance, (int, float)) # True
+
+
+#### ================================= ####
+## understanding strings ##
+#### ================================= ####
+print('Hello\nworld')
+# Hello
+# world
+print('Name:\tAlice')  # Name:   Alice
+print('C:\\Users\\Alice')  # C:\Users\Alice
+
+my_str = 'Hello world'
+print('Hello' in my_str)  # True
+print('hey' in my_str)    # False
+print('hi' in my_str)    # False
+print('e' in my_str)  # True
+print('f' in my_str)  # False
+
+my_str = 'Hello world'
+print(len(my_str)) #11
+
+my_str = "Hello world"
+print(my_str[0])  # H
+print(my_str[6]) #w (there is a space between hello and world so [5] is blank)
+my_str = 'Hello world'
+print(my_str[-1])  # d (starts from the last and retreats as we descrease the num)
+print(my_str[-2]) # l
+
+greeting = 'hi'
+greeting = 'hello' #values are immutable
+print(greeting) # hello
+## But :
+greeting = 'hi'
+greeting[0] = 'H' # TypeError: 'str' object does not support item assignment
+
+my_str_1 = 'Hello'
+my_str_2 = "World"
+str_plus_str = my_str_1 + ' ' + my_str_2
+print(str_plus_str) # Hello World
