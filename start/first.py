@@ -1,3 +1,6 @@
+#### ================================= ####
+## variables and printing ##
+#### ================================= ####
 print('Hello world!') # Hello world!
 print('My favorite colors are', 'blue', 'green', 'red') # Output: My favorite colors are blue green red
 
@@ -13,3 +16,8 @@ my_float_var = 4.50
 print('Float:', my_float_var) # Float: 4.5
 my_string_var = 'hello'
 print('String:', my_string_var) # String: hello
+my_boolean_var = True
+print('Boolean:', my_boolean_var) # Boolean: True
+
+developer = 'Devin'
+print(type(developer)) # <class 'str'>
