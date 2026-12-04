@@ -1,5 +1,5 @@
 #### ================================= ####
-## variables and printing ##
+## understanding variables and data types ##
 #### ================================= ####
 print('Hello world!') # Hello world!
 print('My favorite colors are', 'blue', 'green', 'red') # Output: My favorite colors are blue green red
@@ -28,3 +28,8 @@ my_string_var = 'hello'
 print(type(my_string_var))  # <class 'str'>
 my_boolean_var = True
 print(type(my_boolean_var))  # <class 'bool'>
+
+account_balance = '12'
+isinstance(account_balance, int) # False
+account_balance = 12
+isinstance(account_balance, (int, float)) # True
