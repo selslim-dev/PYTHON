@@ -6,7 +6,6 @@ print('My favorite colors are', 'blue', 'green', 'red') # Output: My favorite co
 
 name = 'John Doe' # Python knows this is a string
 age = 25 # Python knows this is an integer
-
 age = 25
 age = 'Twenty-five' #now contains a string instead of an integer 
 
@@ -21,3 +20,11 @@ print('Boolean:', my_boolean_var) # Boolean: True
 
 developer = 'Devin'
 print(type(developer)) # <class 'str'>
+my_integer_var = 10
+print(type(my_integer_var))  # <class 'int'>
+my_float_var = 4.50
+print(type(my_float_var))  # <class 'float'>
+my_string_var = 'hello'
+print(type(my_string_var))  # <class 'str'>
+my_boolean_var = True
+print(type(my_boolean_var))  # <class 'bool'>
