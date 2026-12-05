@@ -79,4 +79,55 @@ print(repeated_sound) # hahaha
 
 name = 'John Doe'
 age = 26
-name_and_age = name + age # TypeError: can only concatenate str (not "int") to str
+# name_and_age = name + age # TypeError: can only concatenate str (not "int") to str
+
+name = 'John Doe'
+age = 26
+name_and_age = name + str(age)
+print(name_and_age) # John Doe26
+name = 'John Doe'
+age = 26
+name_and_age = name  # Start with the name
+name_and_age += str(age)  # Append the age as string
+print(name_and_age)  # John Doe26
+
+name = 'John Doe'
+age = 26
+name_and_age = f'My name is {name} and I am {age} years old'
+print(name_and_age) # My name is John Doe and I am 26 years old
+num1 = 5
+num2 = 10
+print(f'The sum of {num1} and {num2} is {num1 + num2}') # The sum of 5 and 10 is 15
+
+my_str = "Hello world"
+print(my_str[0])  # H
+print(my_str[6])  # w
+print(my_str[-1]) # d
+print(my_str[1:4]) # ell
+print(my_str[:7])  # Hello w
+print(my_str[8:])  # rld
+print(my_str)  # Hello world
+print(my_str[:])  # Hello world
+print(my_str[0:11:2])  # Hlowrd
+print(my_str[::-1]) # dlrow olleH
+
+uppercase_my_str = my_str.upper()
+print(uppercase_my_str)  # HELLO WORLD
+lowercase_my_str = my_str.lower()
+print(lowercase_my_str)  # hello world
+my_str = '  hello world  '
+trimmed_my_str = my_str.strip()
+print(trimmed_my_str)  # hello world
+replaced_my_str = my_str.replace('hello', 'hi')
+print(replaced_my_str)  # hi world
+split_words = my_str.split()
+print(split_words)  # ['hello', 'world']
+my_list = ['hello', 'world']
+joined_my_str = ' '.join(my_list)
+print(joined_my_str)  # hello world
+starts_with_hello = my_str.startswith('hello')
+print(starts_with_hello)  # True
+ends_with_world = my_str.endswith('world')
+print(ends_with_world)  # True
+world_index = my_str.find('world')
+print(world_index)  # 6
