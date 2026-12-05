@@ -66,9 +66,17 @@ greeting = 'hello' #values are immutable
 print(greeting) # hello
 ## But :
 greeting = 'hi'
-greeting[0] = 'H' # TypeError: 'str' object does not support item assignment
+# greeting[0] = 'H' # TypeError: 'str' object does not support item assignment
 
 my_str_1 = 'Hello'
 my_str_2 = "World"
 str_plus_str = my_str_1 + ' ' + my_str_2
 print(str_plus_str) # Hello World
+
+sound = 'ha'
+repeated_sound = sound * 3
+print(repeated_sound) # hahaha
+
+name = 'John Doe'
+age = 26
+name_and_age = name + age # TypeError: can only concatenate str (not "int") to str
