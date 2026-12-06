@@ -131,3 +131,13 @@ ends_with_world = my_str.endswith('world')
 print(ends_with_world)  # True
 world_index = my_str.find('world')
 print(world_index)  # 6
+o_count = my_str.count('o')
+print(o_count)  # 2
+capitalized_my_str = my_str.capitalize()
+print(capitalized_my_str)  # Hello world
+is_all_upper = my_str.isupper()
+print(is_all_upper)  # False
+is_all_lower = my_str.islower()
+print(is_all_lower)  # True || #false otherwise
+title_case_my_str = my_str.title()
+print(title_case_my_str)  # Hello World
