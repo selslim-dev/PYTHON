@@ -141,3 +141,47 @@ is_all_lower = my_str.islower()
 print(is_all_lower)  # True || #false otherwise
 title_case_my_str = my_str.title()
 print(title_case_my_str)  # Hello World
+
+
+#### ================================= ####
+## Conditional Statements and Comparison Operators  ##
+#### ================================= ####
+
+print(3 > 4) # False
+print(3 < 4) # True
+print(3 == 4) # False
+print(4 == 4) # True
+print(3 != 4) # True
+print(3 >= 4) # False
+print(3 <= 4) # True
+
+age = 18
+if age >= 18:
+    print('You are an adult') # You are an adult
+
+age = 12
+if age >= 18:
+    print('You are an adult')
+else:
+    print('You are not an adult yet') # You are not an adult yet
+
+if age >= 18:
+    print('You are an adult')
+elif age >= 13:
+    print('You are a teenager')
+else:
+    print('You are a child') # You are a child
+
+age = 2
+if age >= 65:
+    print('You are a senior citizen')
+elif age >= 30:
+    print('You are an adult in your prime')
+elif age >= 18:
+    print('You are a young adult')
+elif age >= 13:
+    print('You are a teenager')
+elif age >= 3:
+    print('You are a young child')
+else:
+    print('You are a toddler or an infant') # You are a toddler or an infant
