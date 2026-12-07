@@ -3,10 +3,12 @@ age = 21
 seat_type = "Gold"
 show_time = "Evening"
 
-is_member = True
+is_member = False
 is_weekend = False
 
 discount = 0
+
+extra_charges = 0
 
 if age > 17 :
     print("User is eligible to book a ticket")
@@ -23,3 +25,17 @@ else :
     print("User does not qualify for membership discount")
 
 print(f"Discount: {discount:.2f}")
+
+if show_time == "Evening" or is_weekend :
+    extra_charges = 2
+    print("Extra charges will be applied")
+else :
+    print("No extra charges will be applied")
+
+print(f"Extra charges: {extra_charges:.2f}")
+
+
+if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+    print("Ticket booking condition satisfied")
+else :
+    print("Ticket booking failed due to restrictions")
