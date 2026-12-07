@@ -45,5 +45,8 @@ if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
     else:
         service_charges = 1
     print(f"Service charges: {service_charges:.2f}")
+
+    final_price = service_charges + base_price + extra_charges
+    print(f"Final price of ticket: {final_price:.2f}")
 else :
     print("Ticket booking failed due to restrictions")
