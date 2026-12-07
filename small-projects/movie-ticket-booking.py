@@ -40,5 +40,10 @@ if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
     service_charges = 0
     if(seat_type == "Premium"):
         service_charges = 5
+    elif seat_type == "Gold":
+        service_charges = 3 
+    else:
+        service_charges = 1
+    print(f"Service charges: {service_charges:.2f}")
 else :
     print("Ticket booking failed due to restrictions")
