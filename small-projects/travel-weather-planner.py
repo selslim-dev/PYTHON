@@ -1,0 +1,16 @@
+distance_mi = 15
+is_raining = False
+has_bike = False
+has_car = False
+has_ride_share_app = False
+
+
+if distance_mi == False:
+    print(False)
+elif distance_mi <= 1 and is_raining == False:
+    print(True)
+else :
+    print(False)
+
+if distance_mi > 1 and distance_mi <= 6:
+    print(True)
