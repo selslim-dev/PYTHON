@@ -1,6 +1,11 @@
-def caesar(text, shift):
-    if True:
-        print('Shift must be an integer value')
+def caesar(text, shift, encrypt = True):
+    if not isinstance(shift, int) or isinstance(shift, bool):
+        return 'Shift must be an integer value.'
+    if shift < 1 or shift > 25:
+        return "Shift must be an integer between 1 and 25."
+    if not encrypt:
+        shift = -shift
+    
     alphabet = "abcdefghijklmnopqrstuvwxyz"
 
     shifted_alphabet =  alphabet[shift:] + alphabet[0:shift] 
@@ -8,5 +13,11 @@ def caesar(text, shift):
 
     return text.translate(translation_table)
 
-encrypted_text =caesar("freeCodeCamp", 3)
+def encrypt(text, shift):
+    return caesar(text, shift)
+
+def decrypt(text, shift):
+    return caesar(text, shift, False)
+
+encrypted_text =encrypt("freeCodeCamp", 3)
 print(encrypted_text)
