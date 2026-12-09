@@ -27,3 +27,7 @@ def make_fried_egg(available_eggs):
         print("Made a fried egg. Yummy!")
     else:
         print("Could not make a fried egg. Not enough eggs!")
+    return available_eggs
+
+available_eggs = make_fried_egg(available_eggs)
+check_kitchen_stock()
