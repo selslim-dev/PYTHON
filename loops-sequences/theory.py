@@ -101,3 +101,25 @@ programming_languages.index('Java') # 1
 
 
 ############### Tuples ##################
+# A tuple is a Python data type used to create an ordered sequence of values. Tuples can contain a mixed set of data types :
+# they look a lot like Lists
+developer = ('Alice', 34, 'Rust Developer')
+developer = 'Alice', 34, 'Rust Developer'
+print(developer) # ('Alice', 34, 'Rust Developer')
+
+
+##=========================##
+########### LOOPS ########### 
+##=========================##
+programming_languages = ['Rust', 'Java', 'Python', 'C++']
+for language in programming_languages:
+    print(language)
+
+for char in 'code':
+    print(char)
+
+categories = ['Fruit', 'Vegetable']
+foods = ['Apple', 'Carrot', 'Banana']
+for category in categories:
+    for food in foods:
+        print(category, food)
