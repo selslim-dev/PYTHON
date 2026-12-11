@@ -208,3 +208,12 @@ def to_fahrenheit(temp):
     return (temp * 9/5) + 32
 fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
+
+numbers = [1, 2, 3, 4, 5]
+def square(num):
+    return num ** 2
+squared_numbers = list(map(square, numbers))
+print(squared_numbers) # [1, 4, 9, 16, 25]
+
+result = (lambda x: (x**2 + 2*x - 1) if x > 0 else (x**3 - x + 4))(3)
+print(result)  # 14
