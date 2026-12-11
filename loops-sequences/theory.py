@@ -17,3 +17,87 @@ print(programming_languages) # ['JavaScript', 'Java', 'C++', 'Rust']
 developer = ['Jane Doe', 23, 'Python Developer']
 del developer[1]
 print(developer) # ['Jane Doe', 'Python Developer']
+
+'Rust' in programming_languages # True
+'JavaScript' in programming_languages # False
+
+## Nested Lists
+developer = ['Alice', 25, ['Python', 'Rust', 'C++']]
+developer[2] # ['Python', 'Rust', 'C++']
+developer[2][1] # 'Rust'
+
+developer = ['Alice', 34, 'Rust Developer']
+name, age, job = developer
+print(name) # 'Alice'
+print(age) # 34
+print(job) # 'Rust Developer'
+name, *rest = developer
+print(name) # 'Alice'
+print(rest) # [34, 'Rust Developer']
+
+## slicing
+desserts = ['Cake', 'Cookies', 'Ice Cream', 'Pie', 'Brownies']
+desserts[1:4] # ['Cookies', 'Ice Cream', 'Pie']
+
+numbers = [1, 2, 3, 4, 5, 6]
+numbers[1::2] # [2, 4, 6]
+
+######### Methods Used for Lists ############
+# append(value) -- add an item at the end of a list 
+numbers = [1, 2, 3, 4, 5]
+numbers.append(6)
+print(numbers) # [1, 2, 3, 4, 5, 6]
+
+even_numbers = [6, 8, 10]
+numbers.append(even_numbers)
+print(numbers) # [1, 2, 3, 4, 5, [6, 8, 10]]
+
+# extend(val) -- works like append but adds all the elements of a list one by one 
+numbers = [1, 2, 3, 4, 5]
+even_numbers = [6, 8, 10]
+numbers.extend(even_numbers)
+print(numbers) # [1, 2, 3, 4, 5, 6, 8, 10]
+
+# insert(index, value) -- insert value at index in a list
+numbers = [1, 2, 3, 4, 5]
+numbers.insert(2, 2.5)
+print(numbers) # [1, 2, 2.5, 3, 4, 5]
+
+# remove(value) -- removes value from list (first occurence)
+numbers = [10, 20, 30, 40, 50, 50]
+numbers.remove(50)
+print(numbers) # [10, 20, 30, 40, 50]
+
+# pop(index) -- renoves value at index (if no index is specified the last el is removed)
+numbers = [1, 2, 3, 4, 5]
+numbers.pop(1) # The number 2 is returned
+numbers = [1, 2, 3, 4, 5]
+numbers.pop() # The number 5 is returned
+
+# clear() -- empty a list
+numbers = [1, 2, 3, 4, 5]
+numbers.clear()
+print(numbers) # []
+
+# sort() -- sort the elements in place
+numbers = [19, 2, 35, 1, 67, 41]
+numbers.sort()
+print(numbers) # [1, 2, 19, 35, 41, 67]
+
+# sorted() -- this one is  function that worls the same way as sort()
+numbers = [19, 2, 35, 1, 67, 41]
+sorted_numbers = sorted(numbers)
+print(numbers) # [19, 2, 35, 1, 67, 41]
+print(sorted_numbers) # [1, 2, 19, 35, 41, 67]
+
+# reverse() -- reverses a list
+numbers = [6, 5, 4, 3, 2, 1]
+numbers.reverse()
+print(numbers) # [1, 2, 3, 4, 5, 6]
+
+# index(element) -- returns the index of the element
+programming_languages = ['Rust', 'Java', 'Python', 'C++']
+programming_languages.index('Java') # 1
+
+
+############### Tuples ##################
