@@ -13,7 +13,7 @@ def pin_extractor(poems):
                 secret_code += '0'
 
         secret_codes.append(secret_code)
-        return secret_codes
+    return secret_codes
 
 
 poem = """Stars and the moon
