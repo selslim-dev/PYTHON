@@ -10,6 +10,3 @@ def number_pattern(n):
        result += str(i) + " "
 
     return result.strip()
-
-nums  = number_pattern(12)
-print(nums)
