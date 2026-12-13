@@ -7,7 +7,7 @@ def add_setting(settings , new_setting):
         return f"Setting '{key}' already exists! Cannot add a new setting with this name."
 
     settings[key] = value
-    return f"Setting '{key} added with value '{value}' successfully!"
+    return f"Setting '{key}' added with value '{value}' successfully!"
 
 
 def update_setting(settings, new_setting):
