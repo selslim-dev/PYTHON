@@ -6,3 +6,6 @@ def detect_brute_force(logs):
         if value >= 3:
             suspicious_ips.append(key)
     return suspicious_ips
+
+def detect_anomalies(logs):
+    pass
