@@ -55,3 +55,34 @@ print(dog1.species) # French Bulldog
 dog2 = Dog("Tom")
 print(dog2.name)    # Tom
 print(dog2.species) # French Bulldog
+
+class Car:
+    def __init__(self, color, model):
+        self.color = color
+        self.model = model
+
+car_1 = Car("red", "Toyota Corolla")
+car_2 = Car("green", "Lamborghini Revuelto")
+
+print(car_1.model) # Toyota Corolla
+print(car_2.model) # Lamborghini Revuelto
+
+print(car_1.color) # red
+print(car_2.color) # green
+
+
+## custom methods
+class Book:
+    def __init__(self, title, pages):
+        self.title = title
+        self.pages = pages
+
+book1 = Book("Built Wealth Like a Boss", 420)
+book2 = Book("Be Your Own Start", 420)
+
+try:
+    print(len(book1))
+except TypeError:
+    print("TypeError: object of type 'Book' has no len()")
+print(str(book1)) # <__main__.Book object at 0x102ed2900>
+print(book1 == book2) # False even though they have the same number of pages
