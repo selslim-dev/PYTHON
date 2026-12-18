@@ -5,3 +5,4 @@ class MusicalInstrument:
 
 
 instrument_1 = MusicalInstrument("Oboe", "woodwind")
+instrument_2 = MusicalInstrument("Trumpet", "brass")
