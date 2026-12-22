@@ -1,6 +1,6 @@
 from itertools import permutations, product
 
-def solve42(digits):
+def solve24(digits):
     nums = [int(d) for d in digits]
     operators = ["+", "-", "*", "/"]
 
@@ -18,11 +18,15 @@ def solve42(digits):
                 f"({a}{op1}{b}){op2}({c}{op3}{d})"
             ]
 
-        for expression in expressions:
-            try:
-                if abs(eval(expression) - 24) < 1e-9:
-                    return expression
-            except ZeroDivisionError:
-                continue
+            for expression in expressions:
+                try:
+                    if abs(eval(expression) - 24) < 1e-9:
+                        return expression
+                except ZeroDivisionError:
+                    continue
 
     return "no solution exists"
+
+userInput = input("Please enter an integer (4numbers):")
+str(userInput)
+print(solve24(userInput))
