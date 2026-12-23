@@ -13,5 +13,19 @@ class Planet:
         self.planet_type = planet_type
         self.star = star
 
-    def orbit():
-        return f"{name} is orbitting around {star}..."
+    def orbit(self):
+        return f"{self.name} is orbitting around {self.star}..."
+
+    def __str__(self):
+        return f"Planet: {self.name} | Type: {self.planet_type} | Star: {self.star}"
+
+planet_1 = Planet("mars", "exo-planet", "luna-3124")
+planet_2 = Planet("jupiter", "planet", "luna-3124")
+planet_3 = Planet("mercury", "exo", "luna-3124")
+print(planet_1)
+print(planet_2)
+print(planet_3)
+
+print(planet_1.orbit())
+print(planet_2.orbit())
+print(planet_3.orbit())
