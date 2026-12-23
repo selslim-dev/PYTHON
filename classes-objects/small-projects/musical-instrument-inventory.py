@@ -12,3 +12,4 @@ class MusicalInstrument:
 instrument_1 = MusicalInstrument("Oboe", "woodwind")
 instrument_2 = MusicalInstrument("Trumpet", "brass")
 instrument_1.play();
+print(instrument_1.get_fact())
