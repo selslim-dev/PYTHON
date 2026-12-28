@@ -9,3 +9,5 @@ class Email:
     def mark_as_read(self):
         self.read = True
 
+class User:
+    pass
