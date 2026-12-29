@@ -10,8 +10,9 @@ class Email:
         self.read = True
 
 class User:
-    def __init__(self, name):
+    def __init__(self, name, inbox):
         self.name = name
+        self.inbox = []
         
     def send_email(self, receiver, subject, body):
         email = Email(self, receiver, subject, body)
