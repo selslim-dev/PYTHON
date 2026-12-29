@@ -12,8 +12,12 @@ class Email:
 class User:
     def __init__(self, name, inbox):
         self.name = name
-        self.inbox = []
+        self.inbox = Inbox()
         
     def send_email(self, receiver, subject, body):
         email = Email(self, receiver, subject, body)
         receiver.inbox.append(email)
+
+class Inbox:
+    def __init__(self):
+        self.emails = [];
