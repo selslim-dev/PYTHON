@@ -9,21 +9,26 @@ class Email:
     def mark_as_read(self):
         self.read = True
 
+
 class User:
-    def __init__(self, name, inbox):
+    def __init__(self, name):
         self.name = name
         self.inbox = Inbox()
-        
+
     def send_email(self, receiver, subject, body):
         email = Email(self, receiver, subject, body)
-        receiver.inbox.append(email)
         receiver.inbox.receive_email(email)
+
 
 class Inbox:
     def __init__(self):
-        self.emails = [];
+        self.emails = []
+
     def receive_email(self, email):
         self.emails.append(email)
 
+
 alice = User('Alice')
 bob = User('Bob')
+
+alice.send_email(bob, "Hello", "Hi Bob, how are you?")
