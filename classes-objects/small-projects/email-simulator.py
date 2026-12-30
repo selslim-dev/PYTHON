@@ -10,7 +10,8 @@ class Email:
         self.read = True
 
     def display_full_email(self):
-        self.read = self.mark_as_read()
+        self.mark_as_read()
+        print("\n--- Email ---")
 
 class User:
     def __init__(self, name):
@@ -28,3 +29,11 @@ class Inbox:
 
     def receive_email(self, email):
         self.emails.append(email)
+
+
+tory = User('Tory')
+ramy = User('Ramy')
+
+tory.send_email(ramy, "Hello", "Hi Ramy, just saying hello!")
+
+ramy.inbox.emails[0].display_full_email()
