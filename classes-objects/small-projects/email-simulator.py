@@ -18,6 +18,9 @@ class Email:
         print(f"{'Body:':<10}{self.body}")
         print(f"{"":-^29}\n")
 
+    def __str__ (self):
+        pass
+
 class User:
     def __init__(self, name):
         self.name = name
