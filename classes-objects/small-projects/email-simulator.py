@@ -2,7 +2,7 @@ class Email:
     def __init__(self, sender, receiver, subject, body):
         self.sender = sender
         self.receiver = receiver
-        self.subject = subject
+        self.subject = subject  
         self.body = body
         self.read = False
 
@@ -16,6 +16,7 @@ class Email:
         print(f"{'To:':<10}{self.receiver.name}")
         print(f"{'Subject:':<10}{self.subject}")
         print(f"{'Body:':<10}{self.body}")
+        print(f"{"":-^29}\n")
 
 class User:
     def __init__(self, name):
@@ -25,7 +26,6 @@ class User:
     def send_email(self, receiver, subject, body):
         email = Email(self, receiver, subject, body)
         receiver.inbox.receive_email(email)
-
 
 class Inbox:
     def __init__(self):
