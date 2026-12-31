@@ -29,11 +29,3 @@ class Inbox:
 
     def receive_email(self, email):
         self.emails.append(email)
-
-
-tory = User('Tory')
-ramy = User('Ramy')
-
-tory.send_email(ramy, "Hello", "Hi Ramy, just saying hello!")
-
-ramy.inbox.emails[0].display_full_email()
