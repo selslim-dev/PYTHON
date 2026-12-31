@@ -12,8 +12,10 @@ class Email:
     def display_full_email(self):
         self.mark_as_read()
         print(f"\n{' Email ':-^29}")
-        print(f"\n{'From:':<10}{self.sender}")
-        print(f"\n{'To:':<10}{self.receiver}")
+        print(f"{'From:':<10}{self.sender.name}")
+        print(f"{'To:':<10}{self.receiver.name}")
+        print(f"{'Subject:':<10}{self.subject}")
+        print(f"{'Body:':<10}{self.body}")
 
 class User:
     def __init__(self, name):
@@ -31,3 +33,4 @@ class Inbox:
 
     def receive_email(self, email):
         self.emails.append(email)
+
