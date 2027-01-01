@@ -18,9 +18,9 @@ class Email:
         print(f"{'Body:':<10}{self.body}")
         print(f"{'':-^29}\n")
 
-    def __str__ (self):
+    def __str__(self):
         status = "Read" if self.read else "Unread"
-        return f"{[status:^6]} From: {self.sender.name:^10} | Subject: {self.subject} | Status: {status}"
+        return f"[{status:<6}] From: {self.sender.name:<10} | Subject: {self.subject}"
 
 class User:
     def __init__(self, name):
@@ -37,4 +37,5 @@ class Inbox:
 
     def receive_email(self, email):
         self.emails.append(email)
+
 
