@@ -20,6 +20,7 @@ class Email:
 
     def __str__ (self):
         status = "Read" if self.read else "Unread"
+        return f"{[status:^6]} From: {self.sender.name:^10} | Subject: {self.subject} | Status: {status}"
 
 class User:
     def __init__(self, name):
