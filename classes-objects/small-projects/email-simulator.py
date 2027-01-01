@@ -16,10 +16,10 @@ class Email:
         print(f"{'To:':<10}{self.receiver.name}")
         print(f"{'Subject:':<10}{self.subject}")
         print(f"{'Body:':<10}{self.body}")
-        print(f"{"":-^29}\n")
+        print(f"{'':-^29}\n")
 
     def __str__ (self):
-        pass
+        status = "Read" if self.read else "Unread"
 
 class User:
     def __init__(self, name):
