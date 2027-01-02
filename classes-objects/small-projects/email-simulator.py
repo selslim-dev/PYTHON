@@ -37,5 +37,10 @@ class Inbox:
 
     def receive_email(self, email):
         self.emails.append(email)
+    
+    def list_emails(self):
+        if self.emails == [] :
+            print("Your inbox is empty.\n")
+            return
 
 
