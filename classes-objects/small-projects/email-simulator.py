@@ -45,5 +45,9 @@ class Inbox:
         print("\nYour Emails:")
         for i, email in enumerate(self.emails, start=1):
             print(f"{i:>2}. {email}")
+    def read_email(self, index):
+        if self.emails == []:
+            print("Inbox is empty.\n")
+            return 
 
 
